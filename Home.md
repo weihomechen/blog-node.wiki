@@ -1,6 +1,6 @@
 Welcome to the blog-node wiki!
 
-使用前请先阅读[readMe](https://github.com/weihomechen/blog-node/blob/master/README.md)
+使用前请先阅读 [readMe](https://github.com/weihomechen/blog-node/blob/master/README.md)
 
 ## 上传（图片等）报错
 
@@ -27,8 +27,9 @@ exports.oss = {
 
 1、 先停止MySQLServer服务
 
-2、修改 my.cnf或者mysql.ini：
+2、修改 `my.cnf` 或者 `mysql.ini`：
 
+```
 [client]
 default-character-set = utf8mb4
 
@@ -40,7 +41,9 @@ character-set-client-handshake = FALSE
 character-set-server = utf8mb4
 collation-server = utf8mb4_unicode_ci
 init_connect='SET NAMES utf8mb4'
-3、然后重启 service mysql restart
+```
 
-4、进入mysql，查看相关字符集：SHOW VARIABLES WHERE Variable_name LIKE 'character\_set\_%' OR Variable_name LIKE 'collation%';
+3、然后重启 `service mysql restart`
+
+4、进入mysql，查看相关字符集：`SHOW VARIABLES WHERE Variable_name LIKE 'character\_set\_%' OR Variable_name LIKE 'collation%';`
 
